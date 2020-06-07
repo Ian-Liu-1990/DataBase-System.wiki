@@ -6,7 +6,7 @@ Chapter 4
 
 Chapter 5
 
-Chapter 7 E-R圖
+[Chapter 7 E-R圖](https://github.com/Ian-Liu-1990/Data-Processing-System/wiki/Chapter--7-ER-%E5%9C%96)
 
 Chapter 8 E-R圖轉關聯綱要
 
