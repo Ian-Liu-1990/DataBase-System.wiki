@@ -45,6 +45,19 @@
 
 ### DBMS語言
 * DDL:定義概念綱要
+    * create:創建資料庫和資料庫的一些對象(OBJECT):table
+    * drop:刪除數據表、索引、觸發程序、條件約束以及數據表的權限等
+    * alter:修改數據表定義及數據屬性
+* DML:處理資料庫中的資料
+    * insert:向資料庫插入一條數據
+    * delete:刪除表中的一條或多條記錄
+    * update:用於修改表中的數據
+* DQL:
+    * select
+
+* DCL：授權，角色控制等
+    * GRANT – 為使用者賦予訪問許可權
+    * REVOKE – 撤回授權許可權  
 * SDL:定義內部綱要
 * VDL:指定使用者的觀點和它與概念綱要的對映
 * SQL:DDL+VDL+DML
