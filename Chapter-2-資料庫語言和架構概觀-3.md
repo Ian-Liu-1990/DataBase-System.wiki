@@ -1,5 +1,4 @@
 ### 系統發展生命週期(System Development Life Cycle, SDLC) 五個階段->Planning->Analysis->Deisgn->Implentation->maintains,
-5個階段, 最恐怖的到問法, 我們應該做~~~在哪一個階段中,才知道你有背熟!! 此方法不侷限在"資料庫",包括:"大型程式開發"
 
 #### "資料庫"在Planing
 1. **計畫確認與選擇** (企業模型化(Module)):
