@@ -1,3 +1,15 @@
+### 資料定義語言（data definition language，DDL）
+* 定義 : 用於明確定義概念綱要(conceptual schemas)及內部綱要(internal schemas)
+
+* 實現: 為SQL語言集中
+    1. 負責**資料結構定義**
+    2. 資料庫**物件定義**的語言，由CREATE、ALTER與DROP三個語法所組成
+
+* 特性 :
+1. DDL不需要commit.
+
+--------------------------------------
+
 ### SQL VIEW 又稱為虛擬關聯表[Virtual Relations]
 
 * 定義: 藉由 SQL SELECT 查詢**動態組合生成的資料表**，是由實際存在的**其它資料表運算產生的[經濟部]**，它就像是一個虛擬資料表，實際上**資料庫 (或說是硬碟) 裡面是不存在這一個資料表**的 (只存在此 View 的相關定義)
