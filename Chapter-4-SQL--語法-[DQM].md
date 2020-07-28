@@ -1,6 +1,6 @@
 ### 資料操縱語言（Data Manipulation Language, DML）
 * 定義 : 是用於資料庫操作，對資料庫**其中的物件和資料**執行**存取工作的**編程語句，
-* 實現 : 以**INSERT、UPDATE、DELETE三種指令為核心，分別代表插入(意指新增或建立)、更新(修改)與刪除(銷毀)**。而加上 SQL的SELECT語句，歐美地區的開發人員把這四種指令，以「CRUD」(分別為 Create, Retrieve, Update, Delete英文四字首字母縮略的術語)來稱呼；而亞洲地區使用漢語的開發人員，或可能以四個漢字：增 查 改 刪 來略稱。
+* 實現 : 以**INSERT、UPDATE、DELETE三種指令為核心，分別代表插入(意指新增或建立)、更新(修改)與刪除(銷毀)**。而**加上 SQL的SELECT語句**，歐美地區的開發人員把這四種指令，**以「CRUD」(分別為 Create, Retrieve, Update, Delete)來稱呼；以四個漢字：增 查 改 刪 來略稱**。
 
 ### 詳 筆記
 
