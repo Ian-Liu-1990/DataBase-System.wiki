@@ -8,8 +8,14 @@
 2. **邏輯資料模型** : **使用特定資料庫類型建立**的資料模型
 * 例如：關聯式資料模型
 * 各階短發展
-    1. 階層式資料庫模型（Hierarchical Database Model）
-    2. 網路式資料庫模型（Network Database Model）
+    1. 階層式資料庫模型(Hierarchical Database Model) 
+    * 定義 : 資料是由階層式的樹狀結構組成，使用父子關聯指標來連接記錄集合父記錄可以擁有多個子記錄，子記錄只能擁有一個父記錄
+    * 組成 : 記錄型態(Record Type)，父子關聯型態(一對多)，一個父記錄型態（Parent Record Type）關聯到多個子記錄型態
+
+    2. 網路式資料庫模型(Network Database Model)
+    * 定義 : 使用"連接"(link)來連結記錄集合，父記錄可以擁有多個子記錄，子記錄也能擁有多個父記錄
+    * 組成 : 記錄型態(Record Type)，連接型態（一對多）描述兩個記錄型態之間的關係，從擁有者型態（Owner Type）關聯到多個成員型態
+
     3. **關聯式資料庫模型（Relational Database Model）** : 主要**3種元素**
          1. **資料結構(Data Structures)** : 資料的組成方式是**欄和列組成的表格**
  
