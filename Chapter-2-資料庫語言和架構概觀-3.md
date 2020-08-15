@@ -1,4 +1,5 @@
-### 系統發展生命週期(System Development Life Cycle, SDLC) 五個階段->Planning->Analysis->Deisgn->Implentation->maintains,
+## 系統發展生命週期(System Development Life Cycle, SDLC) 
+### [資訊系統開發週期(System Development Life Cycle,SDLC)](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-3-%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90)
 
 #### "資料庫"在Planing
 1. **計畫確認與選擇** (企業模型化(Module)):
