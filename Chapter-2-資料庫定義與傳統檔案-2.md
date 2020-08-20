@@ -1,3 +1,15 @@
+## 關聯表種類
+1. **中繼資料(Meta-data)和基底關聯表(Base Relations)**
+* **基底關聯表(Base Relations)** : 有真正的儲存資料也稱為真實關聯表（Real Relations）
+
+* **中繼資料(Meta-data)** : 或說是Schema，[**儲存於系統目錄(System Catalog)中**，非資料內容本身，**用來描述資料的資料**]()，常當作基底關聯表的表頭資料
+
+2. **視界(Views)**
+* 定義 : 無真正的儲存資料，由其他基底關聯表延伸出的一種[**虛擬關聯表(Virtual Relations)**]()
+
+3. **快照(Snapshots)**
+* 定義 : 在某一個時間點的關聯表內容，**有真正的儲存資料，屬於一種唯讀關聯表**
+
 ### **概念層(Conceptual Level)**
 * 僅存在**一個概念景觀**提供所有使用者
 1. **概念綱要(Conceptual Schema)**
