@@ -1,9 +1,13 @@
 ## 關聯式資料庫模型（Relational Database Model）
 ### 關聯式資料庫
-* 定義 : **一組**關聯表(Relations)的**集合**
+* 定義 : [**一組**關聯表(Relations)的**集合**]()，包含了很多列(Row)與欄(Column)
 
 ### 關聯表的資料結構(Data Structures Of Relations)
 * 組成 :
+
+|對應| [綱要(Schema)]() |[關聯(Relation)]() | [屬性(Attribute)]() | [值組(Tubles)]() |
+|:---:|:---------------:|:-----------------:|:-------------------:|:---------------:|
+||表頭(Heading)|表格|欄位(Field)|列(Row)和欄(Column)|
 
 1. **關聯表綱要(Relation Schema)** : 包含**關聯表名稱、屬性名稱和其定義域**
     * [組成 : 關聯綱要術語](https://github.com/Ian-Liu-1990/DataBase-System/wiki/Chapter--7-%E9%97%9C%E8%81%AF%E7%B6%B1%E8%A6%81%E7%82%BA%E5%9F%BA%E7%A4%8E%E8%BD%89ER-D)
