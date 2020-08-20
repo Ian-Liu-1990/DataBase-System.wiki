@@ -16,12 +16,12 @@
     * 定義 : 使用"連接"(link)來連結記錄集合，父記錄可以擁有多個子記錄，子記錄也能擁有多個父記錄
     * 組成 : 記錄型態(Record Type)，連接型態（一對多）描述兩個記錄型態之間的關係，從擁有者型態（Owner Type）關聯到多個成員型態
 
-    3. **關聯式資料庫模型（Relational Database Model）** : 主要**3種元素**
-         1. **資料結構(Data Structures)** : 資料的組成方式是**欄和列組成的表格**
+    3. [**關聯式資料庫模型（Relational Database Model）**]() : 主要**3種元素**
+         1. [**資料結構(Data Structures)**]() : 資料的組成方式是**欄和列組成的表格**
  
-         2. **資料操作或運算(Data Manipulation或Operations)** : **新增、刪除、更新、和查詢等指令**
+         2. [**資料操作或運算(Data Manipulation或Operations)**]() : **新增、刪除、更新、和查詢等指令**
  
-         3. **完整性限制條件(Integrity Constraints)** : 維護資料**完整性，確保資料是一致的**
+         3. [**完整性限制條件(Integrity Constraints)**]() : 維護資料**完整性，確保資料是一致的**
 
     4. 物件導向式資料庫模型（Object-Oriented Database Model）
 
