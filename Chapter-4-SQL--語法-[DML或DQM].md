@@ -140,3 +140,36 @@ FROM T1
      RIGHT JOIN T2 ON T1.Column = T2.Column
 Where T1.Column IS NULL // 只回傳右關聯，左關聯的不需要了
 ```
+
+### ４. [LEFT JOIN EXCLUDING INNER JOIN]()
+
+```SQL
+SELECT *
+FROM T1
+     LEFT JOIN T2 ON T1.Column = T2.Column
+WhERE
+     T2.Column IS NULL
+```
+
+### ５. [RIGHT JOIN EXCLUDING INNER JOIN]()
+
+```SQL
+SELECT *
+FROM T1
+     RIGHT JOIN T2 ON T1.Column = T2.Column
+WhERE
+     T1.Column IS NULL
+```
+### ６. [FULL OUTER JOIN EXCLUDING INNER JOIN]()
+
+```SQL
+SELECT *
+FROM T1
+     LEFT JOIN ON T1.Column = T2.Column
+WHERE T2.Column IS NULL
+UNION ALL
+SELECT *
+FROM T2
+     RIGHT JOIN ON T1.Column = T1.Column
+WHERE T1.Column IS NULL
+```
