@@ -21,7 +21,7 @@ FROM T1, T2, T3;
 WHERE (T1 與 T2 關聯) AND
       (T2 與 T3 關聯)
 ```
-或
+[**或**]()
 
 ```sql
 SELECT
