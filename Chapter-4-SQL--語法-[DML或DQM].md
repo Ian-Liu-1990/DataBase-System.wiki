@@ -24,7 +24,7 @@ WHERE (T1 與 T2 關聯) AND
 [**或**]()
 
 ```sql
-SELECT
+SELECT *
 FROM T1 
      INNER JOIN T2 ON T1.欄位 = T2.欄位 // 按照關聯順序(T1 與 T2 關聯)
      INNER JOIN T3 ON T2.欄位 = T3.欄位 // 按照關聯順序(T2 與 T3 關聯)
