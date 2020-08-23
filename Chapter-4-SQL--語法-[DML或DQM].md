@@ -21,6 +21,15 @@ FROM T1, T2, T3;
 WHERE (T1 與 T2 關聯) AND
       (T2 與 T3 關聯)
 ```
+或
+
+```sql
+SELECT
+FROM T1 
+     INNER JOIN T2 ON T1.欄位 = T2.欄位 // 按照關聯順序(T1 與 T2 關聯)
+     INNER JOIN T3 ON T2.欄位 = T3.欄位 // 按照關聯順序(T2 與 T3 關聯)
+     INNER JOIN T4 ON T3.欄位 = T4.欄位 // 按照關聯順序(T3 與 T4 關聯)  "順序不要亂"
+```
 
 ### 3. 加入篩選條件
 ```sql
