@@ -217,3 +217,5 @@ FROM
 SELECT
 FROM
 ```
+
+## ５. [SQL 語法](https://github.com/Ian-Liu-1990/SQL-Syntax/wiki)
