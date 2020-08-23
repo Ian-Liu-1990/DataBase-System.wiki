@@ -119,12 +119,12 @@ ORDER BY 資料行1 [ASC/DESC], /DESC], "聚集函數1" [ASC/DESC]
 
 ```
 -----------------
-
 ### ２. [RIGHT JOIN或RIGHT OUTER JOIN]()
 * **定義** : [返回**右表全部列**，並且對應左表，~沒對應到左表的~***右表列顯示為Null***]()
 
 同理 Left Outer JOIN
 
+-----------------
 ### ３. [FULL JOIN或FULL OUTER JOIN(MySQL不支援)]()
 * **定義** : [外連接查詢能**返回左右表裡的所有記錄**，其中左右表裡能關聯起來的記錄被連接後返回。]()
 
@@ -141,6 +141,7 @@ FROM T1
 Where T1.Column IS NULL // 只回傳右關聯，左關聯的不需要了
 ```
 
+-----------------
 ### ４. [LEFT JOIN EXCLUDING INNER JOIN]()
 
 ```SQL
@@ -151,6 +152,7 @@ WhERE
      T2.Column IS NULL
 ```
 
+-----------------
 ### ５. [RIGHT JOIN EXCLUDING INNER JOIN]()
 
 ```SQL
@@ -160,6 +162,8 @@ FROM T1
 WhERE
      T1.Column IS NULL
 ```
+
+-----------------
 ### ６. [FULL OUTER JOIN EXCLUDING INNER JOIN]()
 
 ```SQL
@@ -173,6 +177,8 @@ FROM T2
      RIGHT JOIN ON T1.Column = T1.Column
 WHERE T1.Column IS NULL
 ```
+
+-----------------
 ## ４. 自我合併
 * **定義** : [JOIN的對象**不管是主要還是次要**，***都是自己***，]()
 
