@@ -13,6 +13,13 @@
 
 ### RAID
 
+### [備份策略: 全備份，增量備份，差異備份]()
+
+### [網絡存儲備份架構: DAS、NAS、SAN](https://kknews.cc/zh-tw/code/6z85ylv.html)
+[備援是什麼？不懂來問我！](https://www.ermbc.com/%E5%82%99%E6%8F%B4%EF%BC%9F%E4%B8%8D%E6%87%82%E4%BE%86%E5%95%8F%E6%88%91%EF%BC%81/)
+
+[NAS 與 DAS 是什麼? 簡單介紹比較](https://hojenjen.com/das-vs-nas/)
+
 ## [動態多層索引-(經濟部98)](https://www.ptt.cc/bbs/Examination/M.1384097500.A.900.html)
 ### B-Tree
 
