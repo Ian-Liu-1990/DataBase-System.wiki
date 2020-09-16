@@ -60,7 +60,7 @@
 4. 應用程式限制
 -------------------------
 ## Chapter ＩＶ. 系統分析 
-### １. 概念資料模型塑模 - [需求轉ER圖與EER圖 - 詳](https://github.com/Ian-Liu-1990/DataBase-System/wiki/Chapter-4-%E9%97%9C%E8%81%AF%E5%BC%8F%E6%A8%A1%E5%9E%8B--%E4%BC%81%E6%A5%AD%E8%A1%A8%E5%96%AE%E8%88%87%E6%8F%8F%E8%BF%B0%E6%80%A7%E6%96%87%E5%AD%97%E8%BD%89ER%E5%9C%96#%EF%BC%A9-er%E8%88%87eer)
+### １. 概念資料模型塑模 - [需求轉ER圖與EER圖 - 詳](https://github.com/Ian-Liu-1990/DataBase-System/wiki/Chapter-4---%EF%BC%A9-%E9%97%9C%E8%81%AF%E5%BC%8F%E6%A8%A1%E5%9E%8B--%E4%BC%81%E6%A5%AD%E8%A1%A8%E5%96%AE%E8%88%87%E6%8F%8F%E8%BF%B0%E6%80%A7%E6%96%87%E5%AD%97%E8%BD%89ER%E5%9C%96)
 ### ２. 邏輯資料模型塑模 - [ER圖轉關聯綱要 - 詳]()
 ### ３. 關聯綱要優化 - [正規化 - 詳]()
 * 正規化 :
